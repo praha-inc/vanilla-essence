@@ -68,7 +68,7 @@
     "@vanilla-extract/integration": "8.0.11",
     "eslint": "9.39.5",
     "pkg-pr-new": "0.0.95",
-    "typescript": "5.9.3",
+    "typescript": "7.0.2",
     "vitest": "4.1.12"
   },
   "peerDependencies": {
